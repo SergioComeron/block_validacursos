@@ -116,6 +116,10 @@ jobs:
         if: ${{ !cancelled() }}
         run: moodle-plugin-ci phplint
 
+      - name: Moodle Code Checker
+        if: ${{ !cancelled() }}
+        run: moodle-plugin-ci phpcs
+
       - name: PHP Copy/Paste Detector
         if: ${{ !cancelled() }}
         run: moodle-plugin-ci phpcpd
